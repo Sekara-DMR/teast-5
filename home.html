@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberEdge - Stay Safe Online</title>
+  <link class="code-snippet-link" rel="stylesheet" href="home_styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner fade-in">
+        <div class="hero-box">
+          <h1 class="hero-heading">
+            Cyber<span style="color: #af88f8;">Edge</span>
+          </h1>
+          <p class="hero-tagline">
+            Stay Safe In The Digital World. Learn About Cyber Threats And How To Protect Your Self.
+          </p>
+          <div class="hero-buttons">
+            <a href="threats.html" class="btn-primary">Explore Threats</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="threats-preview" id="threats">
+      <div class="container">
+        <h2 class="section-title">Latest Cyber Threats</h2>
+        <div class="threats-grid">
+
+          <div class="threat-card fade-in">
+            <h2> AI-Powered Scams</h2>
+            <p>Smart phishing emails and text messages without grammar errors.</p>
+            <a href="threats.html#ai-scams" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="threat-card fade-in">
+            <h2> Deepfake Threats</h2>
+            <p>AI-generated video and voice clones used to trick people.</p>
+            <a href="threats.html#deepfakes" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="threat-card fade-in">
+            <h2> Credential Theft</h2>
+            <p>Stealing passwords and accounts using fake login forms.</p>
+            <a href="threats.html#credential-theft" class="learn-more">Learn More →</a>
+          </div>
+
+          <div class="threat-card fade-in">
+            <h2> Ransomware</h2>
+            <p>Malicious software that encrypts and locks up your files.</p>
+            <a href="threats.html#ransomware" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tip-section" id="tip">
+      <div class="container fade-in">
+        <div class="tip-card">
+          <div class="tip-label"> + Security Tip</div>
+          <p class="tip-text" id="tipText">Loading tip...</p>
+          <button class="btn-outline" id="nextTipBtn">Next Tip →</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-name">CyberEdge</p>
+      <p>Individual Assignment - Internet And Web Technologies</p>
+      <p>UWU/ICT/24/082</p>
+      <p>Uva Wellassa University</p>
+    </div>
+  </footer>
+
+  <script src="home_scripts.js"></script>
+</body>
+</html>
